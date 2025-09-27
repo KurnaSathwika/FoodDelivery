@@ -1,0 +1,293 @@
+body {
+
+  font-family: Arial, sans-serif;
+
+  background: #f2f2f2;
+
+  margin: 0;
+
+  padding: 0;
+
+}
+
+
+
+header {
+
+  background-color: #ff4e4e;
+
+  color: white;
+
+  padding: 15px 0;
+
+  text-align: center;
+
+}
+
+
+
+.food-list {
+
+  display: flex;
+
+  flex-direction: column;
+
+  padding: 20px;
+
+  max-width: 800px;
+
+  margin: auto;
+
+}
+
+
+
+.food-card {
+
+  background: #fff;
+
+  display: flex;
+
+  align-items: center;
+
+  padding: 10px;
+
+  margin: 10px 0;
+
+  border-radius: 10px;
+
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+
+}
+
+
+
+.food-card img {
+
+  width: 80px;
+
+  height: 80px;
+
+  border-radius: 8px;
+
+  margin-right: 15px;
+
+  object-fit: cover;
+
+  display: block;
+
+}
+
+
+
+.details {
+
+  flex-grow: 1;
+
+}
+
+
+
+.details h3 {
+
+  margin: 0;
+
+  color: #e63946;
+
+}
+
+
+
+.rating-bar {
+
+  background-color: #ffd60a;
+
+  padding: 5px 10px;
+
+  border-radius: 5px;
+
+  display: inline-block;
+
+  margin-top: 5px;
+
+  font-weight: bold;
+
+}
+
+
+
+.price {
+
+  color: green;
+
+  font-weight: bold;
+
+}
+
+
+
+.add-btn {
+
+  background-color: #28a745;
+
+  color: white;
+
+  padding: 8px 14px;
+
+  border: none;
+
+  border-radius: 5px;
+
+  cursor: pointer;
+
+}
+
+
+
+.cart {
+
+  background: white;
+
+  max-width: 250px;
+
+  margin: 20px auto;
+
+  padding: 20px;
+
+  border-radius: 10px;
+
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+
+  text-align: center;
+
+}
+
+
+
+#checkoutBtn {
+
+  background-color: orange;
+
+  color: white;
+
+  padding: 10px 20px;
+
+  border: none;
+
+  margin-top: 10px;
+
+  border-radius: 5px;
+
+  cursor: pointer;
+
+}
+
+
+
+#resetBtn {
+
+  color: white;
+
+  border: none;
+
+  padding: 10px 20px;
+
+  border-radius: 5px;
+
+  cursor: pointer;
+
+}
+
+
+
+#paymentSection {
+
+  background: white;
+
+  max-width: 600px;
+
+  margin: 20px auto 40px auto;
+
+  padding: 20px;
+
+  text-align: center;
+
+  border-radius: 10px;
+
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+
+}
+
+
+
+.payment-options {
+
+  display: flex;
+
+  gap: 15px;
+
+  justify-content: center;
+
+  flex-wrap: wrap;
+
+  margin-top: 10px;
+
+}
+
+
+
+.payment-card {
+
+  border: 2px solid #ccc;
+
+  border-radius: 10px;
+
+  padding: 10px 15px;
+
+  cursor: pointer;
+
+  width: 120px;
+
+  text-align: center;
+
+  transition: border-color 0.3s ease;
+
+  user-select: none;
+
+  background: #fff;
+
+}
+
+
+
+.payment-card img {
+
+  width: 50px;
+
+  height: 50px;
+
+  object-fit: contain;
+
+  margin-bottom: 8px;
+
+}
+
+
+
+.payment-card.selected {
+
+  border-color: #ff4e4e;
+
+  box-shadow: 0 0 8px #ff4e4eaa;
+
+  background: #ffeaea;
+
+}
+
+
+
+button {
+
+  font-weight: bold;
+
+}
